@@ -1,16 +1,34 @@
-# React + Vite
+# Central de chamados
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Sistema simples de abertura e acompanhamento de chamados de suporte,
+feito para estudar React.
 
-Currently, two official plugins are available:
+**Site:** https://arnaud4474.github.io/chamados/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Funcionalidades
 
-## React Compiler
+- Abrir chamados com título, descrição, categoria e prioridade
+- Filtrar por status e prioridade, e buscar por texto
+- Alterar o status e excluir chamados
+- Dados salvos no navegador (localStorage)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tecnologias
 
-## Expanding the Oxlint configuration
+- React
+- JavaScript
+- Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Como rodar
+
+```bash
+npm install
+npm run dev
+```
+
+Depois abra http://localhost:5173/ no navegador.
+
+## O que aprendi
+
+- Estado com useState e useMemo
+- Componentes e props
+- Hook personalizado (useLocalStorage)
